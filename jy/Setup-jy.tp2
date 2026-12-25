@@ -496,6 +496,30 @@ COPY ~jy\jy\jypr811.spl~ ~override\jypr811.spl~
   SAY UNIDENTIFIED_DESC @205
   SAY DESC @205
 
+COPY ~jy\jy\jypr811a.spl~ ~override\jypr811a.spl~
+  SAY NAME1 @204
+  SAY NAME2 @204
+  SAY UNIDENTIFIED_DESC @205
+  SAY DESC @205
+
+COPY ~jy\jy\jypr811b.spl~ ~override\jypr811b.spl~
+  SAY NAME1 @204
+  SAY NAME2 @204
+  SAY UNIDENTIFIED_DESC @205
+  SAY DESC @205
+
+COPY ~jy\jy\jypr811c.spl~ ~override\jypr811c.spl~
+  SAY NAME1 @204
+  SAY NAME2 @204
+  SAY UNIDENTIFIED_DESC @205
+  SAY DESC @205
+
+COPY ~jy\jy\jypr811d.spl~ ~override\jypr811d.spl~
+  SAY NAME1 @204
+  SAY NAME2 @204
+  SAY UNIDENTIFIED_DESC @205
+  SAY DESC @205
+
 COPY ~jy\jy\jypr812.spl~ ~override\jypr812.spl~
   
 ////////////////////////////功夫特殊///////////////////////////////////////////
